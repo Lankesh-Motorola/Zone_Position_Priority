@@ -1,0 +1,175 @@
+{
+  "cookies": [
+    {
+      "name": "AUTH_SESSION_ID",
+      "value": "M2UzZTY3ODUtNDYzOC04NDAwLTkxZTEtYzVmNWFhZjQ5OWVjLkJyMGxPQVJlSXV2N3MyaWpPby1hZXQyR3JYVW1rYWhlaHJfQkotOFRwLWczYjV3MGhXeV80UUFRYXg1NUp0Q1hrbjBDc0s5OGR6ZjFHTUtYMFZXUFVR.Keycloak-85-19602",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/auth/realms/wcsradminusers/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KC_AUTH_SESSION_HASH",
+      "value": "ud0YOVOVMdWcGWRuRAxayp15YTB2zG2oymVcfP7YRXE",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/auth/realms/wcsradminusers/",
+      "expires": 1775623439.919387,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS01f0cfc6",
+      "value": "01a44d35b25312be5efa05aff2c0dea894c8c1f5cd769a4622b7e1fdb4369ed97a803e5eb49e25be5c032d197c9550e58248e3f753",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/auth/realms/wcsradminusers/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_IDENTITY",
+      "value": "eyJhbGciOiJIUzUxMiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJiODgyMmI2Mi1jZTIxLTRiZGQtYjMyMy0wMDQwZDkzMTA1NDQifQ.eyJleHAiOjE3NzY5MTkzODYsImlhdCI6MTc3NTYyMzM4NiwianRpIjoiN2EyZTA4NzItZTY0NC03YmY4LTFlNjMtYjFjZTVlYmJkOTBkIiwiaXNzIjoiaHR0cHM6Ly93bXMtZGV2LWF1dG9tdG4ubXNpaWRjaXRnY2xvdWQuY29tL2F1dGgvcmVhbG1zL3djc3JhZG1pbnVzZXJzIiwic3ViIjoiOTIzMTQ1ZGUtMjQ0OS00ZDc3LTllMTktNmRkODg5MmQxMGVjIiwidHlwIjoiU2VyaWFsaXplZC1JRCIsInNpZCI6IjNlM2U2Nzg1LTQ2MzgtODQwMC05MWUxLWM1ZjVhYWY0OTllYyIsInN0YXRlX2NoZWNrZXIiOiI0bkJmRVF0aXFLbm1QTlVHRUppQmNOajAzV1VsSXVVV1JiOEc1QzZuZ2FJIn0.s9Y0em-a6MsoTGCIvtVOIdNpFTD5rCTEbmHCTZE0Ra49pEfGpN7LYIlBeWe0ipoReCg1qn7kBB_OZCVN2MSbbA",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/auth/realms/wcsradminusers/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KEYCLOAK_SESSION",
+      "value": "ud0YOVOVMdWcGWRuRAxayp15YTB2zG2oymVcfP7YRXE",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/auth/realms/wcsradminusers/",
+      "expires": 1776919386.644123,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "wcsrLangConfig",
+      "value": "{\"language\":\"English\",\"locale\":\"en_US\",\"lang_iso\":\"en\",\"direction\":\"ltr\"}",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/csrkodiak",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "BIGipServerwms_csrkodiak_https_pool_017021",
+      "value": "!9hVArVg2rpYnxbM26jad1+4r4FVgC+S0EUixbZ3/JEL0nxfTWK8rElALEPBtP44C8zI4XBQ3DzCAtA==",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS01b89de3",
+      "value": "01a44d35b291786995877325c88efca848773b2449177ecc5dedcc8779b94b8b81332faf79723071c1df8903606949e3ff4aca01dc1565470fa3c55f2794131ce9797cee81",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BIGipServerwms_auth_https_pool_017021",
+      "value": "!U1G6gS6vIC4JaZg26jad1+4r4FVgCwVtOOhAFl02BFJDIDmqxB7cWom/AzyB6NH/7605v1KiNTrvgQ==",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS0153efce",
+      "value": "01a44d35b25312be5efa05aff2c0dea894c8c1f5cd769a4622b7e1fdb4369ed97a803e5eb49e25be5c032d197c9550e58248e3f753",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS0153efce028",
+      "value": "0178bb22062e4710d98a32dbfbc5491591b4109a63240e49ec14d495c08fe62f119ebb2c20bcdefcc3d26cbf99c2c9464c1f11337f",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BIGipServerwms_wcsr_https_pool_017021",
+      "value": "!xSDDbl/SUI1FdBo26jad1+4r4FVgC6RVPxH9fkIDLGSSoJEyg38TEp5KMEon5ytk6gWY2czOxZbknw==",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS01f91938",
+      "value": "01a44d35b262c9fce28e2e7bf0bcc3b7d541989be6a2b2d39627e8db7be92e01270453e4cf1a72daf326b893cca84f73a5e9645722",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS01f91938028",
+      "value": "0178bb2206e1dd6b6d27757bd6928d137805b2370b20b504381bd157da90e7767d0f5e432d294d3600f40a734ce81d1b9dad520923",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "accessToken",
+      "value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJhdEVqZUg2SDhOdlZsZ1pERE9fYTJfUGIxUW4yNE9nSGxxbzZ2UG5sa0NnIn0.eyJleHAiOjE3NzU2MzA1ODYsImlhdCI6MTc3NTYyMzM4NiwiYXV0aF90aW1lIjoxNzc1NjIzMzg2LCJqdGkiOiJvZnJ0YWM6MDBlYTgxMzgtNGY3ZS03NWE3LWU5MTQtMTQyOGU5MDAxOTg3IiwiaXNzIjoiaHR0cHM6Ly93bXMtZGV2LWF1dG9tdG4ubXNpaWRjaXRnY2xvdWQuY29tL2F1dGgvcmVhbG1zL3djc3JhZG1pbnVzZXJzIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6IjkyMzE0NWRlLTI0NDktNGQ3Ny05ZTE5LTZkZDg4OTJkMTBlYyIsInR5cCI6IkJlYXJlciIsImF6cCI6Indjc3JhZG1pbnVzZXJzIiwic2lkIjoiM2UzZTY3ODUtNDYzOC04NDAwLTkxZTEtYzVmNWFhZjQ5OWVjIiwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbImRlZmF1bHQtcm9sZXMtd2NzcmFkbWludXNlcnMiLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJvcGVuaWQga3BvYzptY3B0dDp3Y3NyX2FwcCBvZmZsaW5lX2FjY2VzcyBwaG9uZSBwcm9maWxlIDNncHA6bWNwdHQ6cHR0X3NlcnZlciIsInVzZXJyb2xlIjpbIjEiXSwicmVhbG0iOiJ3Y3NyYWRtaW51c2VycyIsInByZWZlcnJlZF91c2VybmFtZSI6Indjc3JfYXV0b21hdGlvbkBtb3RvLmNvbSIsImVtYWlsIjoid2Nzcl9hdXRvbWF0aW9uQG1vdG8uY29tIiwiY2xpZW50X2lkIjoid2NzcmFkbWludXNlcnMifQ.ia0R4VNcurgmBaz9ZmdNM4o-Jh_Y2Hf_welMafr2AsnZMEeY_4PkGAIs0QIw45zifU5yUUSKpElgsyGJU4ciFZF7v5sWx4CE5E3ipK3_V7-pCDzMcTMEC5nTgsmETqmkV58FXAlmzaThohjOUxUa07SOWbPK9WX4HnJXmLx5vN4HdAK6hlFLQR44y5Dn8sfmlx7v7p3c1IadsCXgnu8X-9FlWdi-we8-cmsbH7C8q5R6_biC_K01Rhg-MskPzrSxL9Omn7CJwJZHhODEpzMShTH72umvuA0HVs6V7peD_NqsT-vLXbKuiI0Ty-r-15hGVd2F3rb9mwmqU_YVqGyjmw",
+      "domain": ".wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "TS018373e3",
+      "value": "01a44d35b22fddf9f02b90eaeb6b83832fcf452df0177ecc5dedcc8779b94b8b81332faf79723071c1df8903606949e3ff4aca01dce4b9f3e91d90ab206e4987eb7ef68ad9d3ac0c7ba3a9ae8f495565972dc96e84",
+      "domain": ".wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TS01b89de3028",
+      "value": "0178bb2206fef34c2013939c657413a11c043556f7f4de0129debc9f2d5978048020451d9953bcc8d2791471af74038dd9a43fadb0",
+      "domain": "wms-dev-automtn.msiidcitgcloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}
